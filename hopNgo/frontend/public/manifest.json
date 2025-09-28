@@ -1,0 +1,8 @@
+{
+  "short_name": "HopNgo",
+  "name": "HopNgo - AI Travel Assistant",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
